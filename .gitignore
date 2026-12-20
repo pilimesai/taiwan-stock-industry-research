@@ -1,0 +1,20 @@
+# Personal data / database — never commit
+app.db
+app.db-shm
+app.db-wal
+blobs/
+
+# Dependencies and build output
+node_modules/
+.bun-cache/
+client/dist/
+client/dist-cvm/
+server/dist/
+.space-build/
+.space-build-cvm/
+*.tsbuildinfo
+*.tsbuildinfo.*
+
+# Local tooling state
+.harness/
+audits/

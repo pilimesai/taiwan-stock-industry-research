@@ -1,0 +1,8 @@
+{
+  "description": "A Taiwan stock market industry classification research space with an industry map.",
+  "entry": "client/dist/index.html",
+  "name": "股市產業分類研究",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "gu-shi-chan-ye-fen-lei-yan-jiu"
+}
